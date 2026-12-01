@@ -1,0 +1,8 @@
+{
+  "month": "2026-12",
+  "status": "AWAITING_REVIEW",
+  "created_at": "2026-12-01T08:08:03.669Z",
+  "model_id": "annual-v3-3902d8a675599dd06a51f2088dc3cb476f7cba3bba3a87ebb0078bf2829607dc",
+  "model_sha256": "d043fc78d7b9f769ebd971274f3ee86f217b328f7240e0d351c8ac55cb384710",
+  "validation_sha256": "748c7b73df7e5fbd0d06b46fe1dfc9d5fe1d18bda74bf3a371babb1ced8b2407"
+}

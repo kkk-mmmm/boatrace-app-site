@@ -1,0 +1,29 @@
+{
+  "baseline": {
+    "name": "枠別1着率のみ",
+    "temperature": 1.5,
+    "heldout": {
+      "races": 4120,
+      "log_loss": 4.136770226928076,
+      "top10_hit_rate": 0.4313106796116505
+    }
+  },
+  "delta_log_loss": -0.22764644748804397,
+  "kind": "RETROSPECTIVE_TEMPORAL_HOLDOUT",
+  "training_races": 43933,
+  "tuning_from": "2026-10-02",
+  "test_from": "2026-11-01",
+  "lambda": 0.5,
+  "temperature": 1,
+  "tuning": {
+    "races": 4226,
+    "log_loss": 3.925790962558384,
+    "top10_hit_rate": 0.4699479413156649
+  },
+  "heldout": {
+    "races": 4120,
+    "log_loss": 3.9091237794400318,
+    "top10_hit_rate": 0.4885922330097087
+  },
+  "note": "結果アーカイブからの時系列検証。実運用の締切前保存を証明する成績ではありません。スタート順位は正常な6艇のSTを順位化し、同値は平均順位。"
+}

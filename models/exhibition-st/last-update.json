@@ -1,1 +1,1 @@
-{"through": "2026-12-29", "failures": [{"date": "2026-12-27", "venue_code": "04", "race_no": 1, "error": "スタート情報の艇番・STを確認できません"}], "paired_starts": 67209, "collection": {"lookback_days": 7, "max_races": 300, "attempted_races": 288, "deferred_races": 0}}
+{"through": "2026-12-30", "failures": [{"date": "2026-12-27", "venue_code": "04", "race_no": 1, "error": "スタート情報の艇番・STを確認できません"}], "paired_starts": 68346, "collection": {"lookback_days": 7, "max_races": 300, "attempted_races": 193, "deferred_races": 0}}
